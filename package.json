@@ -1,0 +1,27 @@
+{
+  "name": "subscription-billing-premium",
+  "version": "1.0.0",
+  "description": "Sistema de gestion de suscripciones y facturacion premium en TypeScript.",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts"
+  },
+  "keywords": [
+    "typescript",
+    "solid",
+    "mvc",
+    "observer",
+    "repository",
+    "factory",
+    "singleton"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
